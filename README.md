@@ -1,24 +1,24 @@
 # PureDL
 
-iOS 快捷指令：抖音 / 小红书 / X / TikTok 无水印下载，默认最高画质，保存到相册。
+An iOS Shortcut for watermark-free downloads from Douyin, Xiaohongshu (RedNote), X, and TikTok. Always picks the highest available quality and saves straight to Photos.
 
-## 支持范围
+## Supported
 
-- 抖音：视频（本地解析原画）、图集、实况、图片+实况混合帖（图集/实况借 rcuts 解析接口）
-- 小红书：视频（原片）、图片（原图）、实况（本地解析）
-- X：视频、图片（借 rcuts 解析接口）
-- TikTok：视频（借 rcuts 解析接口）
+- **Douyin**: video (original stream, parsed locally), image posts, live photos, mixed image+live posts (image/live parsing via the rcuts API)
+- **Xiaohongshu**: video (original file), images (original), live photos (parsed locally)
+- **X**: video, images (via the rcuts API)
+- **TikTok**: video (via the rcuts API)
 
-## 安装
+## Install
 
-快捷指令文件未签名，需在 Mac 上签名后安装（iCloud 同步到 iPhone）：
+The shortcut file is unsigned. Sign it on a Mac, then open it (it syncs to iPhone via iCloud):
 
 ```bash
-shortcuts sign -m anyone -i "~/Downloads/PureDL.shortcut" -o "~/Downloads/PureDL.shortcut" && open "~/Downloads/PureDL.shortcut"
+shortcuts sign -m anyone -i "~/Downloads/PureDL.shortcut" -o "~/Downloads/PureDL-signed.shortcut" && open "~/Downloads/PureDL-signed.shortcut"
 ```
 
-签名时出现的 `ERROR: Unrecognized attribute string flag` 是 macOS Sonoma 的无害报错，忽略即可。
+The `ERROR: Unrecognized attribute string flag` messages during signing on macOS Sonoma are harmless.
 
-## 用法
+## Usage
 
-在抖音/小红书/X/TikTok 分享里选这个快捷指令，或复制链接后运行。
+Share a post to this shortcut from Douyin / Xiaohongshu / X / TikTok, or copy a link and run it.
