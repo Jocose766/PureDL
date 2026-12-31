@@ -1,4 +1,4 @@
-# 无水印下载（正式版）
+# PureDL
 
 iOS 快捷指令：抖音 / 小红书 / X / TikTok 无水印下载，默认最高画质，保存到相册。
 
@@ -14,7 +14,7 @@ iOS 快捷指令：抖音 / 小红书 / X / TikTok 无水印下载，默认最�
 快捷指令文件未签名，需在 Mac 上签名后安装（iCloud 同步到 iPhone）：
 
 ```bash
-shortcuts sign -m anyone -i "~/Downloads/无水印下载-正式版.shortcut" -o "~/Downloads/无水印下载.shortcut" && open "~/Downloads/无水印下载.shortcut"
+shortcuts sign -m anyone -i "~/Downloads/PureDL.shortcut" -o "~/Downloads/PureDL.shortcut" && open "~/Downloads/PureDL.shortcut"
 ```
 
 签名时出现的 `ERROR: Unrecognized attribute string flag` 是 macOS Sonoma 的无害报错，忽略即可。
